@@ -16,7 +16,7 @@ h1 {
    font-size: 80px;
 }
 
-.btn-success{
+.btn[hidden]{
   display: none;
 }
 
@@ -97,4 +97,18 @@ h1 {
     h1 {
         font-size: 5em;
     }
+}
+
+.navbar-toggle {
+  margin-left: 0;
+  margin-right: 10px;
+}
+
+.navbar-brand {
+  padding: 0 10px;
+}
+
+.nav-tabs > li > a {
+  font-size: 13px;
+  white-space: nowrap;
 }

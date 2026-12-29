@@ -2,10 +2,13 @@
   "name": "pomolectron",
   "version": "1.2.0",
   "description": "A pomodoro app for your menubar/tray.",
-  "main": "index.js",
   "productName": "Pomolectron",
   "scripts": {
-    "start": "electron ./app"
+    "start": "electrobun dev",
+    "prepare": "electrobun prepare",
+    "test": "bun test tests/*.test.ts",
+    "typecheck": "electrobun prepare && tsc --noEmit",
+    "build": "electrobun build --env=stable"
   },
   "repository": {
     "type": "git",
@@ -34,12 +37,15 @@
     "email": "bullredeyes@gmail.com"
   },
   "devDependencies": {
-    "devtron": "^1.1.2",
-    "electron-packager": "^7.0.3",
-    "electron": "latest",
-    "gulp": "^3.9.1"
+    "@types/bun": "1.3.13",
+    "typescript": "5.9.3"
   },
   "dependencies": {
-    "menubar": "latest"
-  }
+    "electrobun": "2.0.8"
+  },
+  "private": true,
+  "type": "module",
+  "trustedDependencies": [
+    "electrobun"
+  ]
 }
